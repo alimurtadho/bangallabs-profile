@@ -7,8 +7,8 @@ export const site = {
   github: "https://github.com/alimurtadho",
   medium: "https://medium.com/@dho_aldho",
   founder: "Ali Murtadho",
-  role: "AI & Data Solutions Lead",
-  secondaryRole: "R&D Engineering | Digital Transformation"
+  role: "AI Solutions Architect",
+  secondaryRole: "AI PoC & R&D | Data Platforms | Secure AI Infrastructure"
 };
 
 export const whatsappMessage =

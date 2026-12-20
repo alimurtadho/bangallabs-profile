@@ -19,5 +19,5 @@ export const websiteJsonLd = {
   "@type": "WebSite",
   name: site.name,
   url: site.url,
-  description: "AI and Data Solutions, R&D Engineering, and Digital Transformation"
+  description: "AI Solution Architecture, AI Research and Proof of Concept, Data Platforms, and Digital Transformation"
 };

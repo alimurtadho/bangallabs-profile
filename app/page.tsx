@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { BookOpen, BrainCircuit, Building2, CheckCircle2, Cloud, Code2, Database, Factory, Github, LineChart, Linkedin, Mail, MessageCircle, Workflow } from "lucide-react";
+import Link from "next/link";
+import { BookOpen, BrainCircuit, Building2, CheckCircle2, Cloud, Code2, Database, Factory, FileText, Github, LineChart, Linkedin, Mail, MessageCircle, Workflow } from "lucide-react";
 import { Header } from "@/components/Header";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ContactForm } from "@/components/ContactForm";
@@ -13,7 +14,7 @@ import { technologyGroups } from "@/lib/data/technologies";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 
 const stats = [
-  ["6+", "Years Experience"],
+  ["8+", "Years Experience"],
   ["6+", "Industry Domains"],
   ["8", "Selected Projects"],
   ["E2E", "Solution Delivery"]
@@ -22,17 +23,22 @@ const stats = [
 const serviceIcons = [BrainCircuit, Database, LineChart, Workflow, Building2];
 
 const expertise = [
-  ["AI & R&D", "AI solutions, LLM integration, AI automation, and technology research"],
+  ["AI & R&D", "AI solution architecture, proof-of-concept research, LLM integration, and AI automation"],
   ["Business Solutions", "Business analysis, solution design, and digital transformation"],
   ["Data Architecture", "CDC, ETL/ELT, data warehouse, and real-time analytics"],
   ["Engineering Leadership", "Team leadership, technical strategy, and agile delivery"],
   ["Software Engineering", "Backend, frontend, API, and mobile architecture"],
-  ["Cloud & Infrastructure", "AWS, Google Cloud, Docker, Kubernetes, and CI/CD"],
+  ["Cloud & Infrastructure", "AWS, Google Cloud, Docker, Kubernetes, CI/CD, and private networking with NetBird"],
   ["Business Operations", "Workflow digitalization, operational improvement, and sales analytics"],
   ["Data Analytics", "BI, dashboards, business metrics, and data governance"]
 ];
 
 const experienceHighlights = [
+  {
+    role: "AI Solutions Architect",
+    industry: "Freelance — Current",
+    description: "Designing AI solution architectures and researching proof-of-concepts, including AI agent environments with secure private networking."
+  },
   {
     role: "Architecture Lead",
     industry: "Digital Synx",
@@ -122,7 +128,7 @@ export default function Home() {
           <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(8,19,22,0.94)_0%,rgba(8,19,22,0.72)_38%,rgba(8,19,22,0.16)_74%)]" />
           <div className="relative mx-auto flex min-h-[92vh] max-w-7xl items-center px-5 pt-24 lg:px-8">
             <div className="max-w-3xl pb-16 pt-14">
-              <p className="mb-5 text-xs font-bold uppercase tracking-[0.24em] text-teal">AI & Data Solutions Lead | R&D Engineering | Digital Transformation</p>
+              <p className="mb-5 text-xs font-bold uppercase tracking-[0.24em] text-teal">{site.role} | {site.secondaryRole}</p>
               <h1 className="max-w-4xl text-4xl font-semibold leading-[1.08] tracking-normal sm:text-6xl lg:text-7xl">
                 Driving Business Transformation Through Research, Data, AI & Scalable Technology
               </h1>
@@ -174,10 +180,10 @@ export default function Home() {
               <p className="text-xs font-bold uppercase tracking-[0.22em] text-teal">About BangAl Labs</p>
               <h2 className="mt-4 text-3xl font-semibold tracking-normal text-ink sm:text-4xl">Technical leadership grounded in business outcomes.</h2>
               <p className="mt-5 text-lg leading-8 text-ink/70">
-                AI and data solutions professional with 6+ years of experience in technology, data engineering, system architecture, and digital transformation across healthcare, government, edutech, FMCG, banking, and the game industry.
+                AI solutions architect with 8+ years of experience across software development, data engineering, system architecture, and digital transformation in healthcare, government, edutech, FMCG, banking, and the game industry.
               </p>
               <p className="mt-4 leading-8 text-ink/70">
-                I translate business requirements into practical technology solutions, lead cross-functional engineering work, and develop end-to-end digital platforms. The perspective is strengthened by hands-on experience building digital products and managing an avocado agribusiness.
+                My current freelance work focuses on AI solution design, architecture proof-of-concepts, and research, using private networking with NetBird to secure experimental environments. I translate business requirements into practical technology solutions, lead cross-functional engineering work, and develop end-to-end digital platforms. The perspective is strengthened by hands-on experience building digital products and managing an avocado agribusiness.
               </p>
               <div className="mt-8 grid gap-3 text-ink/[0.76] sm:grid-cols-2">
                 {["Business-led solution architecture", "Cross-functional technical leadership", "End-to-end product development", "Hands-on business operations"].map((item) => (
@@ -196,9 +202,9 @@ export default function Home() {
             <SectionHeading
               eyebrow="Leadership Experience"
               title="Architecture and data leadership across fast-moving industries"
-              description="Experience spans digital architecture, banking data leadership, and current work in the game industry."
+              description="Experience spans AI solution architecture, digital architecture, banking data leadership, and work in the game industry."
             />
-            <div className="grid gap-4 lg:grid-cols-3">
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
               {experienceHighlights.map((experience) => (
                 <article key={`${experience.role}-${experience.industry}`} className="rounded border border-white/12 bg-white/[0.07] p-6">
                   <p className="text-sm font-semibold uppercase tracking-[0.16em] text-teal">{experience.industry}</p>
@@ -235,6 +241,11 @@ export default function Home() {
               title="Consulting capabilities for AI, data, and operational scale"
               description="Each engagement starts from business outcomes, then maps the right architecture, data flow, and delivery plan."
             />
+            <p className="-mt-4 mb-10 text-center">
+              <Link href="/brief" data-analytics="services_brief_click" className="font-semibold text-ink underline decoration-teal decoration-2 underline-offset-4 transition hover:text-teal">
+                Have a project in mind? Write a project brief
+              </Link>
+            </p>
             <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-5">
               {services.map((service, index) => {
                 const Icon = serviceIcons[index] ?? BrainCircuit;
@@ -403,6 +414,10 @@ export default function Home() {
                 Share the business problem, current workflow, and expected outcome. BangAl Labs can help shape the solution direction, architecture, and delivery plan.
               </p>
               <div className="mt-8 grid gap-3">
+                <Link href="/brief" data-analytics="contact_brief_click" className="inline-flex items-center gap-3 rounded border border-teal/60 bg-teal/10 px-4 py-3 font-medium text-white transition hover:border-teal hover:bg-teal/20">
+                  <FileText className="text-teal" size={20} />
+                  Project Brief — BRD, PRD, or Feature Request
+                </Link>
                 <a href={whatsappUrl} data-analytics="contact_whatsapp_click" className="inline-flex items-center gap-3 rounded border border-white/[0.14] px-4 py-3 text-white/[0.86] transition hover:border-teal hover:text-white">
                   <MessageCircle className="text-teal" size={20} />
                   WhatsApp

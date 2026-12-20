@@ -3,11 +3,14 @@ import "./globals.css";
 import { site } from "@/lib/data/site";
 import { Analytics } from "@/components/Analytics";
 
+const title = `${site.founder} | ${site.role} - ${site.name}`;
+const description =
+  "AI solution architecture, proof-of-concept research, data platforms, and secure AI infrastructure portfolio by Ali Murtadho.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: "Ali Murtadho | AI & Data Solutions Lead - BangAl Labs",
-  description:
-    "AI and data solutions leadership, R&D engineering, solution architecture, and digital transformation portfolio by Ali Murtadho.",
+  title,
+  description,
   alternates: {
     canonical: "/"
   },
@@ -17,9 +20,8 @@ export const metadata: Metadata = {
     apple: "/images/logo-transparent.png"
   },
   openGraph: {
-    title: "Ali Murtadho | AI & Data Solutions Lead - BangAl Labs",
-    description:
-      "AI and data solutions leadership, R&D engineering, solution architecture, and digital transformation portfolio by Ali Murtadho.",
+    title,
+    description,
     url: site.url,
     siteName: site.name,
     images: [
@@ -35,8 +37,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ali Murtadho | AI & Data Solutions Lead - BangAl Labs",
-    description: "AI, data, R&D engineering, and digital transformation portfolio.",
+    title,
+    description,
     images: ["/images/logo-transparent.png"]
   }
 };

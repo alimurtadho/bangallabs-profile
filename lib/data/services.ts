@@ -7,8 +7,8 @@ export type Service = {
 export const services: Service[] = [
   {
     title: "AI Solution",
-    description: "Computer vision, OCR, LLM, chatbot, and predictive systems for measurable operations impact.",
-    capabilities: ["Computer Vision", "OCR", "LLM", "AI Chatbot", "Predictive Analytics"]
+    description: "Solution architecture and proof-of-concepts for AI agents, computer vision, OCR, LLM, and predictive systems.",
+    capabilities: ["AI Architecture", "Proof of Concept", "AI Agent", "Computer Vision", "OCR", "LLM", "AI Chatbot", "Predictive Analytics"]
   },
   {
     title: "Data Engineering",

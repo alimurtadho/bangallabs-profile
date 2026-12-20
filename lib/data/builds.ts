@@ -8,6 +8,13 @@ export type AdditionalBuild = {
 
 export const additionalBuilds: AdditionalBuild[] = [
   {
+    title: "Hermes AI Agent Proof of Concept",
+    category: "AI Research",
+    status: "PoC / Research",
+    description: "Proof-of-concept research on an AI agent with Hermes, covering solution architecture and private network access to the environment through NetBird.",
+    technologies: ["Hermes", "AI Agent", "NetBird", "Solution Architecture"]
+  },
+  {
     title: "Freshstation Ops",
     category: "Agribusiness Backoffice",
     status: "Foundation in Development",
