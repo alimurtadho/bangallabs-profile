@@ -2,6 +2,9 @@
   "name": "bangallabs-profile",
   "version": "0.1.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "BangAl Labs (Ali Murtadho) <https://bangallabs.web.id/>",
+  "homepage": "https://bangallabs.web.id/",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

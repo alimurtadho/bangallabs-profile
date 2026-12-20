@@ -66,3 +66,9 @@ npm run build
 docker compose config
 curl -I https://bangallabs.web.id
 ```
+
+## License
+
+Created by [BangAl Labs](https://bangallabs.web.id/). Copyright (c) 2025-2026 BangAl Labs (Ali Murtadho). All rights reserved.
+
+This repository is source-available under the custom [BangAl Labs Website License](./LICENSE): you may read and study the code and run it locally for non-commercial learning, but public deployment, commercial use, and redistribution require prior written permission. The brand, logos, written content, and contact details are not licensed. Third-party dependencies keep their own open-source licenses.

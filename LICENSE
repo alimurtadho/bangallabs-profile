@@ -1,0 +1,82 @@
+BangAl Labs Website License
+Version 1.0
+
+Copyright (c) 2025-2026 BangAl Labs (Ali Murtadho). All rights reserved.
+Created by BangAl Labs — https://bangallabs.web.id/
+
+This license applies to the source code, design, copy, data files, images,
+logos, and other materials in this repository (the "Work"), except for the
+third-party components described in section 6.
+
+1. PERMITTED USE
+   You may, free of charge:
+   a. view, read, and study the Work for personal learning and reference;
+   b. run an unmodified or modified copy locally for evaluation and
+      non-commercial learning purposes;
+   c. quote short excerpts of the code with attribution (see section 3).
+
+2. RESTRICTIONS
+   Unless you have prior written permission from BangAl Labs, you may NOT:
+   a. deploy, host, or publish the Work, or a derivative of it, on any public
+      domain or service, whether free or paid;
+   b. use the Work, or a derivative of it, for a commercial purpose, including
+      client projects, resale, templates, themes, or SaaS offerings;
+   c. sell, sublicense, redistribute, or share the Work as a whole or in
+      substantial part;
+   d. remove or alter this license, copyright notices, or the attribution in
+      section 3;
+   e. present the Work as your own, or imply that BangAl Labs endorses you or
+      your product.
+
+3. ATTRIBUTION
+   Any permitted use, copy, or excerpt of the Work must keep the notice:
+
+       Created by BangAl Labs — https://bangallabs.web.id/
+
+   When written permission under section 2 is granted, this notice must stay
+   visible (for example in the page footer or credits) and must link to
+   https://bangallabs.web.id/ unless the permission states otherwise.
+
+4. BRAND, CONTENT, AND PERSONAL DATA (NOT LICENSED)
+   No license is granted for the following, which remain the exclusive
+   property of their owners:
+   a. the names "BangAl Labs", "Bang Allabs", and "Ali Murtadho", and any
+      related logos, marks, and brand identity (including files in
+      public/images/);
+   b. written content, case studies, portfolio entries, project descriptions,
+      and client or product references in lib/data/;
+   c. contact details, social profiles, and any other personal or business
+      information of BangAl Labs or its founder.
+   You must replace all of the above before any use that has been approved
+   under section 2.
+
+5. CONTRIBUTIONS
+   Unless agreed otherwise in writing, any contribution you submit to this
+   repository is provided under the terms of this license, and you grant
+   BangAl Labs a perpetual, worldwide, royalty-free right to use, modify, and
+   distribute it as part of the Work.
+
+6. THIRD-PARTY COMPONENTS
+   The Work depends on open-source software (such as Next.js, React,
+   Tailwind CSS, and lucide-react), each distributed under its own license.
+   This license does not change those terms, and they are not re-licensed by
+   BangAl Labs. See package.json and the packages in node_modules for details.
+
+7. TERMINATION
+   Your rights under this license end automatically if you breach any of its
+   terms. On termination you must stop all use and delete all copies of the
+   Work in your possession.
+
+8. NO WARRANTY
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL
+   BANGAL LABS OR ITS AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE WORK OR ITS USE.
+
+9. GOVERNING LAW
+   This license is governed by the laws of the Republic of Indonesia.
+
+10. PERMISSION REQUESTS
+    To request written permission or a commercial license, contact BangAl Labs
+    through https://bangallabs.web.id/.
